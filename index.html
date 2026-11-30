@@ -1336,48 +1336,6 @@
       .footer-links a:hover {
         color: #54dfc2;
       }
-      .visitor-counter-wrap {
-        display: flex;
-        justify-content: center;
-        margin-top: 18px;
-      }
-      .visitor-counter {
-        display: inline-flex;
-        align-items: center;
-        gap: 8px;
-        padding: 6px 13px;
-        border-radius: 999px;
-        background: rgba(255, 255, 255, 0.06);
-        border: 1px solid rgba(255, 255, 255, 0.14);
-        color: #dbe3ff;
-        font-size: 12px;
-        font-weight: 500;
-        backdrop-filter: blur(6px);
-      }
-      .visitor-dot {
-        width: 7px;
-        height: 7px;
-        border-radius: 50%;
-        background: var(--green);
-        box-shadow: 0 0 0 0 rgba(8, 201, 149, 0.55);
-        animation: visitorPulse 2.2s infinite;
-      }
-      @keyframes visitorPulse {
-        0% {
-          box-shadow: 0 0 0 0 rgba(8, 201, 149, 0.55);
-        }
-        70% {
-          box-shadow: 0 0 0 6px rgba(8, 201, 149, 0);
-        }
-        100% {
-          box-shadow: 0 0 0 0 rgba(8, 201, 149, 0);
-        }
-      }
-      .visitor-count {
-        color: #54dfc2;
-        font-weight: 800;
-        font-variant-numeric: tabular-nums;
-      }
 
       @media (max-width: 900px) {
         .nav-links {
@@ -3272,17 +3230,6 @@
           >
         </div>
       </div>
-      <div class="container visitor-counter-wrap">
-        <div
-          class="visitor-counter"
-          id="visitor-counter"
-          aria-label="عدد زوار الموقع"
-        >
-          <span class="visitor-dot" aria-hidden="true"></span>
-          <span>عدد الزوار:</span>
-          <strong class="visitor-count" id="visitor-count">...</strong>
-        </div>
-      </div>
     </footer>
 
     <!-- عارض تكبير اللقطات -->
@@ -3487,52 +3434,6 @@
         lightbox.classList.add("open");
         document.body.style.overflow = "hidden";
       });
-
-      // عداد الزوار الأنيق مع منع التكرار عند تحديث الصفحة
-      (async function initVisitorCounter() {
-        const countEl = document.getElementById("visitor-count");
-        const boxEl = document.getElementById("visitor-counter");
-        if (!countEl || !boxEl) return;
-
-        const key = "examixapp.com/support";
-        const storageKey = "examix_last_visit_ts";
-        const now = Date.now();
-        let shouldHit = true;
-        try {
-          const last = Number(localStorage.getItem(storageKey) || 0);
-          if (now - last < 12 * 60 * 60 * 1000) shouldHit = false;
-        } catch {}
-
-        const endpoint = shouldHit
-          ? `https://abacus.jasoncameron.dev/hit/${key}`
-          : `https://abacus.jasoncameron.dev/get/${key}`;
-
-        try {
-          const res = await fetch(endpoint);
-          if (!res.ok) throw new Error("counter_failed");
-          const data = await res.json();
-          const target = Number(data?.value);
-          if (!Number.isFinite(target)) throw new Error("invalid_count");
-
-          if (shouldHit) {
-            try {
-              localStorage.setItem(storageKey, String(now));
-            } catch {}
-          }
-
-          const duration = 650;
-          const start = performance.now();
-          const step = (ts) => {
-            const p = Math.min(1, (ts - start) / duration);
-            const eased = 1 - Math.pow(1 - p, 3);
-            countEl.textContent = Math.round(target * eased).toLocaleString("en-US");
-            if (p < 1) requestAnimationFrame(step);
-          };
-          requestAnimationFrame(step);
-        } catch {
-          boxEl.style.display = "none";
-        }
-      })();
     </script>
   </body>
 </html>

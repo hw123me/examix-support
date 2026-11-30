@@ -2538,7 +2538,7 @@
                 type="button"
                 role="tab"
                 aria-selected="false"
-                data-gif="assets/gif/استيراد الطلاب.gif"
+                data-gif="assets/gif/استيراد الطلاب.gif?v=3"
                 data-step="٢"
                 data-title="استيراد الطلاب من نظام نور"
                 data-desc="استورد كشف الطلاب من ملف Excel المصدّر من نظام نور مع توزيعهم التلقائي على الصفوف والشعب."
@@ -2570,7 +2570,7 @@
                 type="button"
                 role="tab"
                 aria-selected="false"
-                data-gif="assets/gif/الاختبارات والتصحيح.gif"
+                data-gif="assets/gif/الاختبارات والتصحيح.gif?v=2"
                 data-step="٤"
                 data-title="الاختبارات والتصحيح الآلي"
                 data-desc="أنشئ الاختبار ومفتاح الإجابة، اطبع أوراق OMR، ثم امسح أوراق الطلاب للتصحيح الفوري ومراجعة الحالات."
@@ -2586,7 +2586,7 @@
                 type="button"
                 role="tab"
                 aria-selected="false"
-                data-gif="assets/gif/التقارير وتحليل النتائج.gif"
+                data-gif="assets/gif/التقارير وتحليل النتائج.gif?v=2"
                 data-step="٥"
                 data-title="التقارير وتحليل النتائج"
                 data-desc="استعرض الإحصائيات وتحليل الأسئلة، وصدّر الكشوف إلى Excel أو PDF أو انقل الدرجات مباشرة إلى نظام نور."
@@ -3394,7 +3394,8 @@
         guideDesc.textContent = btn.dataset.desc;
 
         const gifSrc = btn.dataset.gif;
-        const nextSrc = forceReload ? `${gifSrc}?t=${Date.now()}` : gifSrc;
+        const sep = gifSrc.includes("?") ? "&" : "?";
+        const nextSrc = forceReload ? `${gifSrc}${sep}t=${Date.now()}` : gifSrc;
         guideImg.classList.add("loading");
         guideLoader.classList.add("active");
         guideImg.alt = `شرح متحرك: ${btn.dataset.title} في إكزامكس`;

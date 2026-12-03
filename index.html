@@ -114,6 +114,22 @@
       href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <!-- Microsoft Clarity: استبدل CLARITY_PROJECT_ID بمعرّف مشروعك من clarity.microsoft.com -->
+    <script type="text/javascript">
+      (function (c, l, a, r, i, t, y) {
+        if (!i || i === "zn70v0t010") return;
+        c[a] =
+          c[a] ||
+          function () {
+            (c[a].q = c[a].q || []).push(arguments);
+          };
+        t = l.createElement(r);
+        t.async = 1;
+        t.src = "https://www.clarity.ms/tag/" + i;
+        y = l.getElementsByTagName(r)[0];
+        y.parentNode.insertBefore(t, y);
+      })(window, document, "clarity", "script", "CLARITY_PROJECT_ID");
+    </script>
     <style>
       :root {
         color-scheme: light;
@@ -585,8 +601,16 @@
       }
       .section.soft {
         background:
-          radial-gradient(circle at 12% 10%, rgba(32, 201, 232, 0.035), transparent 24%),
-          radial-gradient(circle at 88% 90%, rgba(8, 201, 149, 0.035), transparent 24%),
+          radial-gradient(
+            circle at 12% 10%,
+            rgba(32, 201, 232, 0.035),
+            transparent 24%
+          ),
+          radial-gradient(
+            circle at 88% 90%,
+            rgba(8, 201, 149, 0.035),
+            transparent 24%
+          ),
           var(--soft);
       }
       .section-heading {
@@ -1297,6 +1321,59 @@
       .pricing-card .button {
         margin-top: auto;
         align-self: flex-start;
+      }
+      .launch-offer {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 18px;
+        max-width: 820px;
+        margin: 0 auto 24px;
+        padding: 20px 24px;
+        border-radius: 18px;
+        border: 1.5px solid rgba(8, 201, 149, 0.45);
+        background: linear-gradient(
+          135deg,
+          #0d1658 0%,
+          #112a6b 65%,
+          #0c4d5b 100%
+        );
+        color: #fff;
+        box-shadow: 0 16px 36px rgba(16, 22, 93, 0.14);
+      }
+      .launch-offer-copy {
+        flex: 1 1 320px;
+      }
+      .launch-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 4px 11px;
+        margin-bottom: 8px;
+        border-radius: 999px;
+        background: rgba(8, 201, 149, 0.18);
+        border: 1px solid rgba(8, 201, 149, 0.5);
+        color: #7df5d0;
+        font-size: 11.5px;
+        font-weight: 700;
+      }
+      .launch-offer-copy h3 {
+        margin: 0 0 4px;
+        font-size: 18px;
+        color: #fff;
+      }
+      .launch-offer-copy p {
+        margin: 0;
+        color: #d7e2ff;
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      .launch-offer .button {
+        background: linear-gradient(135deg, var(--green) 0%, #0ea5a4 100%);
+        color: #06211c;
+        font-weight: 800;
+        white-space: nowrap;
       }
       .download-link:hover {
         color: #057b63;
@@ -2220,7 +2297,8 @@
                 مباشرة.
               </p>
               <div class="feature-tags">
-                <span>تحليل الأسئلة</span><span>Excel و PDF</span><span>لصق في نور</span>
+                <span>تحليل الأسئلة</span><span>Excel و PDF</span
+                ><span>لصق في نور</span>
               </div>
             </article>
 
@@ -2516,7 +2594,11 @@
             </p>
           </div>
           <div class="guide-showcase">
-            <div class="guide-steps" role="tablist" aria-label="خطوات استخدام التطبيق">
+            <div
+              class="guide-steps"
+              role="tablist"
+              aria-label="خطوات استخدام التطبيق"
+            >
               <button
                 class="guide-step-btn active"
                 type="button"
@@ -2546,7 +2628,10 @@
                 <span class="guide-step-num">٢</span>
                 <span class="guide-step-copy">
                   <strong>استيراد الطلاب</strong>
-                  <span>رفع كشف نظام نور (Excel) وقراءة الصفوف والشعب تلقائياً.</span>
+                  <span
+                    >رفع كشف نظام نور (Excel) وقراءة الصفوف والشعب
+                    تلقائياً.</span
+                  >
                 </span>
               </button>
               <button
@@ -2618,14 +2703,26 @@
             <div class="guide-stage" aria-live="polite">
               <div class="guide-stage-bar">
                 <div class="guide-stage-title">
-                  <span class="guide-badge" id="guide-badge">الخطوة ١ من ٦</span>
+                  <span class="guide-badge" id="guide-badge"
+                    >الخطوة ١ من ٦</span
+                  >
                   <strong id="guide-title">إنشاء مرحلة دراسية</strong>
                 </div>
                 <div class="guide-stage-actions">
-                  <button class="guide-icon-btn" id="guide-replay" type="button" title="إعادة تشغيل العرض">
+                  <button
+                    class="guide-icon-btn"
+                    id="guide-replay"
+                    type="button"
+                    title="إعادة تشغيل العرض"
+                  >
                     ↻ إعادة
                   </button>
-                  <button class="guide-icon-btn" id="guide-zoom" type="button" title="تكبير العرض">
+                  <button
+                    class="guide-icon-btn"
+                    id="guide-zoom"
+                    type="button"
+                    title="تكبير العرض"
+                  >
                     ⤢ تكبير
                   </button>
                 </div>
@@ -2637,15 +2734,22 @@
                   src="assets/gif/إنشاء مرحلة.gif"
                   alt="شرح متحرك: إنشاء مرحلة دراسية في إكزامكس"
                 />
-                <div class="guide-loader" id="guide-loader">جاري تحميل العرض المتحرك...</div>
+                <div class="guide-loader" id="guide-loader">
+                  جاري تحميل العرض المتحرك...
+                </div>
               </div>
               <div class="guide-stage-footer">
                 <p class="guide-stage-desc" id="guide-desc">
-                  أنشئ المرحلة الدراسية المستقلة واضبط اسم المدرسة خلال ثوانٍ لتبدأ العمل بقاعدة بيانات منظمة.
+                  أنشئ المرحلة الدراسية المستقلة واضبط اسم المدرسة خلال ثوانٍ
+                  لتبدأ العمل بقاعدة بيانات منظمة.
                 </p>
                 <div class="guide-nav-btns">
-                  <button class="guide-nav-btn" id="guide-prev" type="button">→ السابق</button>
-                  <button class="guide-nav-btn" id="guide-next" type="button">التالي ←</button>
+                  <button class="guide-nav-btn" id="guide-prev" type="button">
+                    → السابق
+                  </button>
+                  <button class="guide-nav-btn" id="guide-next" type="button">
+                    التالي ←
+                  </button>
                 </div>
               </div>
             </div>
@@ -2943,8 +3047,8 @@
                 من قسم <strong>التقارير</strong> اختر الاختبار ثم اضغط على زر
                 <strong>«عرض تحليل الاختبار»</strong> لتفتح نافذة تفصيلية تعرض
                 نسبة الحضور والغياب، متوسط الدرجات، أعلى وأدنى درجة، توزيع
-                التقديرات، ونسبة الإتقان لكل سؤال على حدة، مع أزرار مخصصة
-                لتصدير تقرير التحليل بصيغة Excel أو حفظه وطباعته بصيغة PDF.
+                التقديرات، ونسبة الإتقان لكل سؤال على حدة، مع أزرار مخصصة لتصدير
+                تقرير التحليل بصيغة Excel أو حفظه وطباعته بصيغة PDF.
               </div>
             </details>
             <details class="faq-item">
@@ -2952,13 +3056,12 @@
                 كيف أتنقل بسرعة بين أقسام المرحلة داخل التطبيق؟
               </summary>
               <div class="faq-a">
-                تضم واجهة المرحلة قائمة جانبية ثابتة على اليمين تبقى ظاهرة
-                أثناء العمل للتنقل الفوري بنقرة واحدة بين:
+                تضم واجهة المرحلة قائمة جانبية ثابتة على اليمين تبقى ظاهرة أثناء
+                العمل للتنقل الفوري بنقرة واحدة بين:
                 <strong>الرئيسية</strong>، <strong>استيراد الطلاب</strong>،
                 <strong>إدارة اللجان</strong> (المدمجة مع طباعة مستنداتها)،
-                <strong>الاختبارات والتصحيح الآلي</strong>، و<strong
-                  >التقارير</strong
-                >.
+                <strong>الاختبارات والتصحيح الآلي</strong>،
+                و<strong>التقارير</strong>.
               </div>
             </details>
             <details class="faq-item">
@@ -2989,13 +3092,13 @@
                 هل يمكن استخدام الجهاز الثاني من الاشتراك في مدرسة أخرى؟
               </summary>
               <div class="faq-a">
-                الاشتراك مخصّص للاستخدام من جهازين داخل المدرسة الواحدة أو المجمع
-                التعليمي؛ لأن المزامنة السحابية تحفظ نسخة واحدة مشتركة لكل مرحلة
-                تحت نفس كود الاشتراك واسم المدرسة. وفي حال استخدام المزامنة
-                السحابية بين مدرستين مختلفتين، ستظهر حالة تعارض وتُستبدل
-                بيانات إحدى المدرستين ببيانات الأخرى عند الرفع أو التنزيل. وفي
-                حال استخدام الاشتراك في أكثر من مدرسة بالمخالفة لشروط الباقة،
-                تحتفظ الإدارة بحق إيقاف أو إلغاء الاشتراك.
+                الاشتراك مخصّص للاستخدام من جهازين داخل المدرسة الواحدة أو
+                المجمع التعليمي؛ لأن المزامنة السحابية تحفظ نسخة واحدة مشتركة
+                لكل مرحلة تحت نفس كود الاشتراك واسم المدرسة. وفي حال استخدام
+                المزامنة السحابية بين مدرستين مختلفتين، ستظهر حالة تعارض
+                وتُستبدل بيانات إحدى المدرستين ببيانات الأخرى عند الرفع أو
+                التنزيل. وفي حال استخدام الاشتراك في أكثر من مدرسة بالمخالفة
+                لشروط الباقة، تحتفظ الإدارة بحق إيقاف أو إلغاء الاشتراك.
               </div>
             </details>
           </div>
@@ -3093,6 +3196,23 @@
               الواحدة أو المجمع.
             </p>
           </div>
+          <div class="launch-offer" aria-label="عرض الإطلاق المحدود">
+            <div class="launch-offer-copy">
+              <span class="launch-badge">★ عرض إطلاق محدود</span>
+              <h3>فصل دراسي كامل مجاناً لأول 20 مدرسة</h3>
+              <p>
+                احجز مقعد مدرستك المجاني لهذا الفصل مع مساعدة مباشرة في إعداد
+                أول اختبار — مقابل مشاركة رأيك وتجربتك بعد الاستخدام.
+              </p>
+            </div>
+            <a
+              class="button"
+              href="https://wa.me/966542158808?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%AD%D8%AC%D8%B2%20%D9%85%D9%82%D8%B9%D8%AF%20%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A%20%D8%B6%D9%85%D9%86%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D8%A3%D9%88%D9%84%2020%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D9%81%D9%8A%20%D8%A5%D9%83%D8%B2%D8%A7%D9%85%D9%83%D8%B3"
+              target="_blank"
+              rel="noopener noreferrer"
+              >احجز مقعدك المجاني ←</a
+            >
+          </div>
           <div class="pricing-grid">
             <article class="pricing-card">
               <h3>باقة فصل دراسي</h3>
@@ -3103,7 +3223,7 @@
               </div>
               <a
                 class="button"
-                href="https://wa.me/966542158808"
+                href="https://wa.me/966542158808?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%20%D8%A7%D9%84%D9%88%D8%A7%D8%AD%D8%AF%20(180%20%D8%B1%D9%8A%D8%A7%D9%84)"
                 target="_blank"
                 rel="noopener noreferrer"
                 >تواصل للاشتراك</a
@@ -3118,7 +3238,7 @@
               </div>
               <a
                 class="button"
-                href="https://wa.me/966542158808"
+                href="https://wa.me/966542158808?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D8%A8%D8%A7%D9%84%D8%A7%D8%B4%D8%AA%D8%B1%D8%A7%D9%83%20%D9%81%D9%8A%20%D8%A8%D8%A7%D9%82%D8%A9%20%D8%A7%D9%84%D9%81%D8%B5%D9%84%D9%8A%D9%86%20%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D8%B3%D9%8A%D9%8A%D9%86%20(320%20%D8%B1%D9%8A%D8%A7%D9%84)"
                 target="_blank"
                 rel="noopener noreferrer"
                 >تواصل للاشتراك</a
@@ -3372,7 +3492,9 @@
       });
 
       // دليل الاستخدام التفاعلي بالصور المتحركة (GIF)
-      const guideButtons = Array.from(document.querySelectorAll(".guide-step-btn"));
+      const guideButtons = Array.from(
+        document.querySelectorAll(".guide-step-btn"),
+      );
       const guideImg = document.getElementById("guide-img");
       const guideLoader = document.getElementById("guide-loader");
       const guideBadge = document.getElementById("guide-badge");

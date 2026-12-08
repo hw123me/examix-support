@@ -1845,6 +1845,89 @@
           flex-direction: column;
           text-align: center;
         }
+        .sister-card {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+      .sister-app {
+        padding-block: 38px 54px;
+      }
+      .sister-card {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+        padding: 24px 28px;
+        border-radius: 22px;
+        background: linear-gradient(135deg, #10223c 0%, #1b365d 100%);
+        color: #ffffff;
+        border: 1px solid rgba(56, 228, 192, 0.28);
+        box-shadow: 0 18px 38px rgba(16, 34, 60, 0.16);
+      }
+      .sister-info {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+      .sister-icon {
+        width: 64px;
+        height: 64px;
+        border-radius: 16px;
+        flex-shrink: 0;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.28);
+      }
+      .sister-badge {
+        display: inline-block;
+        font-size: 11.5px;
+        font-weight: 700;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: rgba(56, 228, 192, 0.16);
+        color: #38e4c0;
+        margin-bottom: 6px;
+      }
+      .sister-info h3 {
+        margin: 0 0 4px;
+        font-size: 1.15rem;
+        font-weight: 800;
+        color: #ffffff;
+      }
+      .sister-info p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: rgba(255, 255, 255, 0.82);
+        max-width: 560px;
+      }
+      .sister-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 22px;
+        border-radius: 12px;
+        background: linear-gradient(135deg, #00a896, #33bfa9);
+        color: #ffffff;
+        font-weight: 700;
+        font-size: 0.94rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-decoration: none;
+        box-shadow: 0 8px 20px rgba(0, 168, 150, 0.35);
+        transition: transform 0.18s ease, box-shadow 0.18s ease;
+      }
+      .sister-cta:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px rgba(0, 168, 150, 0.45);
+      }
+      @media (max-width: 600px) {
+        .sister-info {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+        .sister-cta {
+          width: 100%;
+          justify-content: center;
+        }
       }
       @media (prefers-reduced-motion: reduce) {
         *,
@@ -3378,6 +3461,38 @@
           </div>
         </div>
       </section>
+
+      <!-- منتج شقيق: تطبيق Synclass للجدول المدرسي -->
+      <section class="sister-app" aria-label="تطبيقاتنا الأخرى">
+        <div class="container">
+          <div class="sister-card">
+            <div class="sister-info">
+              <img
+                src="synclass/assets/app_icon.png"
+                alt="أيقونة تطبيق Synclass سينكلاس"
+                class="sister-icon"
+                width="64"
+                height="64"
+              />
+              <div>
+                <span class="sister-badge">من نفس المطوّر • جديد</span>
+                <h3>تطبيق Synclass (سينكلاس) — الجدول المدرسي الذكي</h3>
+                <p>
+                  نظام ذكي لإدارة وتوليد الجدول المدرسي وحصص الانتظار اليومية دون تعارضات، مع دعم الاستيراد من نور والتعبئة التلقائية في منصة مدرستي (تجربة مجانية 14 يوماً).
+                </p>
+              </div>
+            </div>
+            <a
+              href="https://synclass.examixapp.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sister-cta"
+            >
+              اكتشف سينكلاس <span aria-hidden="true">←</span>
+            </a>
+          </div>
+        </div>
+      </section>
     </main>
 
     <footer>
@@ -3392,6 +3507,11 @@
         <div class="footer-links">
           <a href="#المزايا">المزايا</a
           ><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a
+          ><a
+            href="https://synclass.examixapp.com"
+            target="_blank"
+            rel="noopener noreferrer"
+            >تطبيق سينكلاس للجدول</a
           ><a href="mailto:support@examixapp.com">البريد الإلكتروني</a
           ><a
             href="https://x.com/ExamixApp"

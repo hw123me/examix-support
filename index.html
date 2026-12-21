@@ -479,7 +479,13 @@
         background: rgba(255, 255, 255, 0.1);
       }
       .hero-sub-action {
+        display: none;
         margin-top: 12px;
+      }
+      @media (max-width: 768px) {
+        .hero-sub-action {
+          display: block;
+        }
       }
       .button-wa-share {
         display: inline-flex;

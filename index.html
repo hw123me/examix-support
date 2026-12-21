@@ -478,26 +478,18 @@
       .button-outline:hover {
         background: rgba(255, 255, 255, 0.1);
       }
-      .hero-sub-action {
-        display: none;
-        margin-top: 12px;
-      }
-      @media (max-width: 768px) {
-        .hero-sub-action {
-          display: block;
-        }
-      }
       .button-wa-share {
-        display: inline-flex;
+        display: none;
         align-items: center;
+        justify-content: center;
         gap: 8px;
-        min-height: 40px;
+        min-height: 44px;
         padding: 0 16px;
         border: 1px solid rgba(8, 201, 149, 0.42);
-        border-radius: 11px;
-        background: rgba(8, 201, 149, 0.1);
+        border-radius: 13px;
+        background: rgba(8, 201, 149, 0.12);
         color: #8bf5d5;
-        font-size: 12.5px;
+        font-size: 13px;
         font-weight: 600;
         transition:
           background 0.2s,
@@ -506,6 +498,12 @@
       .button-wa-share:hover {
         background: rgba(8, 201, 149, 0.2);
         border-color: rgba(8, 201, 149, 0.75);
+      }
+      @media (max-width: 768px) {
+        .button-wa-share {
+          display: inline-flex;
+          width: 100%;
+        }
       }
       .trust-row {
         display: flex;
@@ -2219,11 +2217,6 @@
               <a class="button" href="#التحميلات"
                 >جرّب النسخة المجانية الآن <span aria-hidden="true">←</span></a
               >
-              <a class="button-outline" href="#المزايا"
-                >اكتشف المزايا الـ ١٢ <span aria-hidden="true">←</span></a
-              >
-            </div>
-            <div class="hero-sub-action">
               <a
                 class="button-wa-share"
                 href="https://wa.me/?text=%D8%B1%D8%A7%D8%A8%D8%B7%20%D8%AA%D8%AD%D9%85%D9%8A%D9%84%20%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%20%D8%A5%D9%83%D8%B2%D8%A7%D9%85%D9%83%D8%B3%20(Examix)%20%D9%84%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2%3A%0Ahttps%3A%2F%2Fapps.microsoft.com%2Fdetail%2F9nvdcgbkhtc5%3Fhl%3Dar-SA%26gl%3DSA%0A%0A%D8%A5%D8%B6%D8%A7%D9%81%D8%A9%20%D8%A5%D9%83%D8%B2%D8%A7%D9%85%D9%83%D8%B3%20%D9%84%D9%84%D9%85%D8%AA%D8%B5%D9%81%D8%AD%20(%D9%86%D9%88%D8%B1)%3A%0Ahttps%3A%2F%2Fchromewebstore.google.com%2Fdetail%2Fcdhoigggallnnepgjboaapibpdphgcbe%0A%0A%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%AF%D8%B9%D9%85%3A%0Ahttps%3A%2F%2Fexamixapp.com"
@@ -2248,6 +2241,9 @@
                 </svg>
                 أرسل رابط التحميل للواتساب
               </a>
+              <a class="button-outline" href="#المزايا"
+                >اكتشف المزايا الـ ١٢ <span aria-hidden="true">←</span></a
+              >
             </div>
             <div class="hero-highlights">
               <span class="hero-pill">✓ متوافق مع نظام نور</span>

@@ -418,6 +418,30 @@
         background: var(--green);
         box-shadow: 0 0 12px var(--green);
       }
+      .hero-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+      .hero-offer-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+        padding: 7px 14px;
+        border-radius: 999px;
+        background: rgba(8, 201, 149, 0.16);
+        border: 1px solid rgba(8, 201, 149, 0.48);
+        color: #7df5d0;
+        font-size: 12px;
+        font-weight: 700;
+        text-decoration: none;
+        transition: transform 0.15s ease, background 0.15s ease;
+      }
+      .hero-offer-badge:hover {
+        background: rgba(8, 201, 149, 0.25);
+        transform: translateY(-1px);
+      }
       h1 {
         margin: 20px 0 16px;
         max-width: 650px;
@@ -2204,8 +2228,13 @@
       <section class="hero" id="الرئيسية">
         <div class="container hero-grid">
           <div>
-            <div class="eyebrow">
-              <span></span> إدارة الاختبارات… بطريقة أذكى وأدق
+            <div class="hero-badges">
+              <div class="eyebrow">
+                <span></span> إدارة الاختبارات… بطريقة أذكى وأدق
+              </div>
+              <a class="hero-offer-badge" href="#الاشتراكات">
+                🔥 تفعيل مجاني للاختبارات (لأول 30 مدرسة) ←
+              </a>
             </div>
             <h1>اختباراتك<br /><em>تُدار بذكاء.</em></h1>
             <p class="hero-copy">
@@ -3573,17 +3602,23 @@
               الكبيرة (حتى 4 أجهزة).
             </p>
           </div>
-          <div class="launch-offer" aria-label="اكتمال مقاعد عرض الإطلاق">
+          <div class="launch-offer" aria-label="عرض الاختبارات المجاني لـ 30 مدرسة">
             <div class="launch-offer-copy">
-              <span class="launch-badge">✓ اكتملت المقاعد (20 / 20 مدرسة)</span>
-              <h3>اكتملت جميع مقاعد عرض الإطلاق المجاني (20 مدرسة)</h3>
+              <span class="launch-badge">🔥 عرض الاختبارات • متاح لأول 30 مدرسة فقط</span>
+              <h3>تفعيل مجاني بالكامل لاختبارات هذا الفصل (30 مدرسة)</h3>
               <p>
-                شكراً لتفاعلكم! تم حجز كامل المقاعد المجانية المخصّصة للإطلاق،
-                ويمكنك الآن تجربة التطبيق عبر كود التجربة أو الاشتراك مباشرة في
-                إحدى الباقات أدناه.
+                بالتزامن مع اقتراب الاختبارات النهائية، أتحنا 30 مقعداً مجانياً
+                لتشغيل إكزامكس في مدرستك بكامل المزايا طوال فترة اختبارات هذا
+                الفصل. احجز مقعدك الآن قبل نفاد المقاعد.
               </p>
             </div>
-            <a class="button" href="#التحميلات">جرّب التطبيق مجاناً ←</a>
+            <a
+              class="button"
+              href="https://wa.me/966542158808?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AD%D8%AC%D8%B2%20%D9%85%D9%82%D8%B9%D8%AF%20%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%AA%D9%8A%20%D8%B6%D9%85%D9%86%20%D8%A7%D9%84%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D8%AC%D8%A7%D9%86%D9%8A%20%D9%84%D9%81%D8%AA%D8%B1%D8%A9%20%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%20(%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%80%2030%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9)"
+              target="_blank"
+              rel="noopener noreferrer"
+              >احجز مقعد مدرستك مجاناً ←</a
+            >
           </div>
           <div class="pricing-grid">
             <article class="pricing-card">
@@ -3761,9 +3796,7 @@
           ><img src="icons/app_icon.png" alt="" /> إكزامكس Examix</a
         >
         <span>منصة متكاملة لإدارة الاختبارات المدرسية</span>
-        <span
-          >تطوير: عبدالرزاق المعلوي · رقم وثيقة العمل الحر: FL-175369540</span
-        >
+        <span>إكزامكس Examix · موثّق لدى منصة العمل الحر: FL-175369540</span>
         <div class="footer-links">
           <a href="#المزايا">المزايا</a
           ><a href="#الأسئلة-الشائعة">الأسئلة الشائعة</a

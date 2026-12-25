@@ -436,7 +436,9 @@
         font-size: 12px;
         font-weight: 700;
         text-decoration: none;
-        transition: transform 0.15s ease, background 0.15s ease;
+        transition:
+          transform 0.15s ease,
+          background 0.15s ease;
       }
       .hero-offer-badge:hover {
         background: rgba(8, 201, 149, 0.25);
@@ -2160,22 +2162,27 @@
     </script>
     <!-- TikTok Pixel Code End -->
     <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18590625013"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=AW-18590625013"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
 
-  gtag('config', 'AW-18590625013');
-</script>
+      gtag("config", "AW-18590625013");
+    </script>
     <!-- Event snippet for subscribe conversion page -->
-<script>
-  gtag('event', 'conversion', {
-      'send_to': 'AW-18590625013/xWFTCNHr0NMdEPXZ2aBF',
-      'value': 1.0,
-      'currency': 'SAR'
-  });
-</script>
+    <script>
+      gtag("event", "conversion", {
+        send_to: "AW-18590625013/xWFTCNHr0NMdEPXZ2aBF",
+        value: 1.0,
+        currency: "SAR",
+      });
+    </script>
   </head>
   <body>
     <header>
@@ -3464,10 +3471,10 @@
                     <code>ثاني ثانوي منازل</code>)؛ عندها سيظهرون كأعمدة مستقلة
                     في <strong>التوزيع اليدوي بالجدول</strong>، فتضع أعدادهم في
                     لجنة المنازل فقط وتضع <code>0</code> في بقية اللجان مع
-                    إمكانية تخصيص بداية رقم جلوس مستقلة لهم. وإذا استوردتهم
-                    بنفس اسم صف المنتظمين، يمكنك بعد التوزيع فتح كشف اللجنة
-                    واستخدام زر <strong>«نقل إلى لجنة أخرى»</strong> لنقلهم
-                    إلى لجنة المنازل مع ثبات أرقام جلوسهم.
+                    إمكانية تخصيص بداية رقم جلوس مستقلة لهم. وإذا استوردتهم بنفس
+                    اسم صف المنتظمين، يمكنك بعد التوزيع فتح كشف اللجنة واستخدام
+                    زر <strong>«نقل إلى لجنة أخرى»</strong> لنقلهم إلى لجنة
+                    المنازل مع ثبات أرقام جلوسهم.
                   </li>
                   <li>
                     <strong>في حال عدم استيرادهم مع ملف الطلاب:</strong> إذا
@@ -3478,6 +3485,11 @@
                     لتسكينهم في لجنتهم دون المساس بتوزيع المنتظمين. أما إذا كانت
                     اختباراتهم وتقاريرهم منفصلة تماماً فيمكنك إنشاء
                     <strong>مرحلة مستقلة</strong> باسم «المنازل».
+                  </li>
+                  <li>
+                    <strong>ملاحظة:</strong>
+                    لمن ينشئه يدوياً أعمدة ملف الاكسل: اسم الطالب | رقم الهوية |
+                    الصف | الفصل
                   </li>
                 </ul>
               </div>
@@ -3651,9 +3663,14 @@
               الكبيرة (حتى 4 أجهزة).
             </p>
           </div>
-          <div class="launch-offer" aria-label="عرض الاختبارات المجاني لـ 30 مدرسة">
+          <div
+            class="launch-offer"
+            aria-label="عرض الاختبارات المجاني لـ 30 مدرسة"
+          >
             <div class="launch-offer-copy">
-              <span class="launch-badge">🔥 عرض الاختبارات • متاح لأول 30 مدرسة فقط</span>
+              <span class="launch-badge"
+                >🔥 عرض الاختبارات • متاح لأول 30 مدرسة فقط</span
+              >
               <h3>تفعيل مجاني بالكامل لاختبارات هذا الفصل (30 مدرسة)</h3>
               <p>
                 بالتزامن مع اقتراب الاختبارات النهائية، أتحنا 30 مقعداً مجانياً
